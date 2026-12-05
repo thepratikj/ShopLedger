@@ -1,0 +1,12 @@
+node_modules/
+.env
+.env.*
+!.env.example
+logs/
+*.log
+credentials/
+*.pem
+*.key
+.DS_Store
+*.bak
+data/*.tmp.json
